@@ -1,0 +1,38 @@
+{
+  "id": "ch2", "number": "02", "title": "주인 없는 방", "sub": "THE ROOM WITH TWO DESKS",
+  "text": "하진의 맞은편 자리에는 칠 년째 주인이 없다. 아무도 이상하게 여기지 않았다.",
+  "map": "city", "home": "depot",
+  "stations": ["유리내역", "유실물 기지", "선반 구역", "유실물과", "전차대"],
+  "party": ["yunseul", "hajin"],
+  "cines": ["badge", "descent", "vera", "names", "office", "boss_intro", "boss_phase", "boss_end", "epilogue", "yeonho_talk"],
+  "npcs": [{ "id": "yeonho", "at": [6.6, 72.6, 215], "from": 8, "to": 14, "cine": "yeonho_talk", "clip": "Idle_Torch_Loop" }],
+  "lost": [
+    { "id": "lunch", "name": "식은 도시락", "text": "젓가락이 두 벌 들어 있다. 하나는 한 번도 꺼낸 적이 없는 새것이다.", "at": [-16.9, -5.2] },
+    { "id": "mitten", "name": "벙어리장갑 한 짝", "text": "이름표: '왼손'. 나머지 한 짝의 이름표에는 '기다리는 중' 이라고 적혀 있다.", "at": [17.2, 40] },
+    { "id": "musicbox", "name": "멈춘 오르골", "text": "태엽을 감으면 자장가가 나온다. 마지막 한 음만 늘 비어 있다.", "at": [-17.2, 56] },
+    { "id": "ledger", "name": "야간 근무 일지", "text": "칠 년 치 서명이 전부 두 줄이다. 아랫줄은 하얗게 지워졌는데, 볼펜 자국은 남아 있다.", "at": [-8.4, 90.6] },
+    { "id": "stamp", "name": "닳은 도장", "text": "'반환 완료'. 이 기지에서 딱 하나, 먼지가 앉지 않은 도장이다.", "at": [17.4, 91.8] }
+  ],
+  "flow": [
+    { "type": "cine", "id": "badge", "env": "night", "station": 0, "spawn": [0, -11, 0] },
+    { "type": "cine", "id": "descent", "map": "depot", "env": "depot", "station": 1, "spawn": [0, -34, 0] },
+    { "type": "join", "who": "doyun" },
+    { "type": "battle", "goal": "이름표를 붙이러 온 잔향을 막기", "station": 1, "arena": [0, -20, 9.4], "waves": [["tagger", "tagger"], ["porter", "tagger", "diver"]], "env": "depot", "spawn": [0, -26, 0], "bgm": "battle", "hint": "가방 머리는 *이름표*를 부채꼴로 던집니다. 옆으로 돌면 사이가 벌어집니다" },
+    { "type": "goto", "goal": "끝이 보이지 않는 선반 사이로", "sub": "A 구역부터 H 구역까지, 전부 누군가의 것", "station": 2, "at": [0, 15], "r": 4, "spawn": [0, -10, 0], "bgm": "deep", "hint": "선반 뒤쪽 통로로도 갈 수 있습니다. 노란 빛은 유실물입니다" },
+    { "type": "cine", "id": "vera" },
+    { "type": "join", "who": "vera" },
+    { "type": "battle", "goal": "선반을 지키는 잔향 돌파하기", "station": 2, "arena": [0, 36, 8.8], "waves": [["tagger", "runner", "tagger"], ["porter", "tagger", "caller", "runner"]], "spawn": [0, 30, 0], "bgm": "battle", "hint": "큰 짐꾼은 *가드 게이지*를 깎아야 멈춥니다. 회피 뒤 반격이 가장 많이 깎습니다" },
+    { "type": "goto", "goal": "G 구역, '이름' 서랍 앞으로", "sub": "열람 금지", "station": 2, "at": [-3, 58], "r": 4.5, "spawn": [0, 45, 0], "bgm": "tense" },
+    { "type": "cine", "id": "names" },
+    { "type": "battle", "goal": "서랍을 되찾으려는 잔향 막기", "station": 2, "arena": [0, 60, 8.6], "waves": [["porter", "tagger", "singer"], ["porter", "porter", "tagger", "runner"]], "spawn": [0, 55, 0], "bgm": "battle" },
+    { "type": "goto", "goal": "불 켜진 방, 유실물과로", "sub": "책상이 두 개 있다", "station": 3, "at": [-4.6, 83.7], "r": 3.2, "spawn": [0, 70, 0], "bgm": "deep" },
+    { "type": "cine", "id": "office" },
+    { "type": "join", "who": "nuri" },
+    { "type": "goto", "goal": "전차대로 나가기", "sub": "도장 찍는 소리가 가까워진다", "station": 4, "at": [0, 98], "r": 3.8, "spawn": [-2, 86, 40], "bgm": "tense", "hint": "마지막 구간입니다. *P* 키로 함께 싸울 승객을 고르세요", "hintTouch": "마지막 구간입니다. 일시정지의 *승객 편성*에서 승객을 고르세요" },
+    { "type": "cine", "id": "boss_intro", "env": "archive" },
+    { "type": "boss", "boss": "sorter", "adds": ["tagger", "porter"], "goal": "분류를 멈추게 하기", "sub": "도장은 격자로 떨어진다. 빈칸이 있다", "station": 4, "arena": [0, 122, 18.5], "phaseCine": "boss_phase", "env": "archive", "spawn": [0, 112, 0], "bgm": "boss", "hint": "바닥에 *격자*가 그려지면 불이 들어오지 않은 칸으로 들어가세요", "hintTouch": "바닥에 *격자*가 그려지면 불이 들어오지 않은 칸으로 들어가세요" },
+    { "type": "cine", "id": "boss_end" },
+    { "type": "cine", "id": "epilogue", "map": "city", "env": "dawn", "station": 0, "spawn": [0, -10, 0] },
+    { "type": "clear", "env": "dawn" }
+  ]
+}

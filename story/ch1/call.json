@@ -1,0 +1,23 @@
+{ "id": "call", "end": [0, -10, 180], "steps": [
+  { "env": "night", "rain": 0.5, "rift": 0.35, "bgm": "field", "hide": ["noah", "stationmaster"], "place": { "yunseul": [0, -11, 0], "mir": [-3.8, -17.6, 40], "hajin": [12, -19, 270] }, "prop": { "parcel": "yunseul.leftHand", "phone": "yunseul.rightHand" }, "anim": { "yunseul": "Idle_TalkingPhone_Loop", "mir": "Idle_Lantern_Loop" }, "shot": { "type": "free", "pos": [-15, 11, -34], "at": [2, 6, 12], "to": { "pos": [-5.6, 2.6, -19.5], "at": [0.4, 1.5, -9] }, "fov": 48, "dur": 7, "ease": "inout", "dof": false } },
+  { "fade": 0, "sfx": "chime", "v": 0.6, "wait": 1.6 },
+  { "card": { "kind": "chapter", "title": "이름을 부르는 역", "sub": "제1화  ·  LINE 0", "dur": 4 }, "wait": 4.8 },
+  { "shot": { "type": "medium", "on": "yunseul", "angle": 28, "off": 0.35, "move": { "push": 0.16 }, "dur": 9 }, "face": { "yunseul": "neutral" }, "say": "yunseul", "text": "실장님, 이 상자요. 받는 분이 '*승강장의 모든 분*'이래요. 몇 명인데요, 그게?" },
+  { "say": "dispatch", "name": "배차 실장", "voice": false, "text": "나도 몰라. 보낸 사람 칸은 비었고, 메모가 하나 있어. '*큰 소리로 읽어 주세요.*'" },
+  { "face": { "yunseul": "serious" }, "shot": { "type": "close", "on": "yunseul", "angle": -36, "off": -0.16, "move": { "orbit": 8 }, "dur": 7 }, "say": "yunseul", "text": "…또 이런 거야. 어디로 가야 되는지도 없이." },
+  { "prop": { "phone": null }, "anim": { "yunseul": "Idle_Loop" }, "walk": { "mir": [-1.5, -13.2, 1.8, 40] }, "shot": { "type": "wide", "on": "yunseul", "angle": 204, "dist": 4.6, "height": 0.1, "off": -0.7, "fov": 37, "move": { "push": 0.08 }, "dur": 6 }, "face": { "mir": "smile" }, "say": "mir", "text": "기사님, 오늘도 0번이에요? 이제 저도 안 놀라요. 놀라는 법을 까먹었나." },
+  { "turn": { "yunseul": "mir" }, "look": { "yunseul": "mir", "mir": "yunseul" }, "shot": { "type": "ots", "on": "mir", "with": "yunseul", "side": -1, "move": { "push": 0.1 }, "dur": 8 }, "say": "mir", "text": "근데 요즘 이상한 방송이 나와요. 자정마다 *이름*을 부르거든요. 불린 분은… 다음 날 출근을 안 하시고." },
+  { "bgm": "tense", "env": "night", "sfx": ["chime1", "glitch"], "rift": 0.7, "shake": 0.15, "face": { "mir": "surprised", "yunseul": "surprised" }, "look": { "yunseul": [0, 9, 20], "mir": [0, 9, 20] }, "shot": { "type": "free", "pos": [-2.4, 0.9, -16.4], "at": [0.1, 2.2, -8], "to": { "pos": [-2.1, 1.1, -15.8], "at": [0.4, 6, 14] }, "fov": 46, "dur": 5, "dof": false }, "wait": 1.4 },
+  { "say": "announcer", "name": "안내 방송", "voice": false, "text": "승객 여러분께 안내 말씀 드립니다. 승객 *미르* 님. 승객 *미르* 님. 기다리시는 분이 계십니다." },
+  { "shot": { "type": "close", "on": "mir", "angle": 8, "off": 0.06, "fov": 24, "move": { "push": 0.2 }, "dur": 6 }, "look": { "mir": null }, "face": { "mir": "neutral" }, "sfx": "heart", "wait": 1.6 },
+  { "say": "mir", "text": "…네. 갈게요." },
+  { "shot": { "type": "wide", "on": "mir", "angle": 150, "dist": 6, "height": 0.2, "off": -1, "fov": 40 }, "look": { "yunseul": "mir" }, "walk": { "mir": [-0.4, -21.4, 1.25, 180] }, "turn": { "yunseul": 190 }, "sfx": "train", "v": 0.7, "say": "yunseul", "text": "미르 씨? 어디 가요. …*미르 씨!*" },
+  { "walk": { "hajin": [2.4, -13.2, 3.2, 210] }, "shot": { "type": "bust", "on": "yunseul", "angle": -24, "off": -0.2 }, "face": { "yunseul": "serious" }, "wait": 1.0 },
+  { "look": { "hajin": "mir", "yunseul": "hajin" }, "shot": { "type": "two", "on": "yunseul", "with": "hajin", "side": -1, "move": { "orbit": -8 }, "dur": 9 }, "face": { "hajin": "serious" }, "say": "hajin", "text": "붙잡아도 소용없어. *이름이 불린 사람*은 대답부터 하고, 그다음에 걷지. 이번 달만 스물둘이야." },
+  { "face": { "yunseul": "angry" }, "choice": [ { "text": "그럼 데리러 가야죠. 저 배송 기사예요.", "goto": "go", "set": { "go": true } }, { "text": "…하진 씨 이름도 불린 적 있어요?", "goto": "ask" } ] },
+  { "label": "ask", "shot": { "type": "close", "on": "hajin", "angle": 24, "off": 0.12, "move": { "push": 0.1 }, "dur": 7 }, "look": { "hajin": null }, "say": "hajin", "text": "아니. 다만 방송에서… 내 *맞은편 자리* 번호를 부른 적은 있어. 아무도 대답하지 않더군." },
+  { "label": "go", "shot": { "type": "bust", "on": "yunseul", "angle": 22, "off": 0.2, "move": { "push": 0.12 }, "dur": 7 }, "look": { "yunseul": "mir" }, "face": { "yunseul": "serious" }, "say": "yunseul", "text": "받는 분, '승강장의 모든 분'. 메모, '큰 소리로 읽어 주세요'. 이거… *거기로 가는 거네.*" },
+  { "sfx": ["rift", "train"], "shake": 0.7, "flash": 0.5, "color": "#a5fff0", "fx": { "type": "train", "at": [-30, 0.1, -20], "yaw": 90, "color": "#3ff0d0", "dur": 2.4 }, "shot": { "type": "free", "pos": [3.6, 1.0, -7.4], "at": [-0.6, 2.2, -20], "to": { "pos": [3.0, 0.8, -8.4], "at": [-0.6, 2.6, -21] }, "fov": 56, "roll": -5, "dur": 3, "dof": false }, "wait": 1.4 },
+  { "walk": { "yunseul": [-0.6, -20, 5.2], "hajin": [0.9, -19.6, 5.2] }, "wait": 0.9 },
+  { "fade": 1, "color": "#eafffb", "wait": 1.2 }
+] }

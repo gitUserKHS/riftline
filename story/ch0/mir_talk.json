@@ -1,0 +1,5 @@
+{ "id": "mir_talk", "steps": [
+  { "face": { "mir": "neutral" }, "turn": { "mir": "yunseul" }, "look": { "mir": "cam" }, "shot": { "type": "bust", "on": "mir", "angle": 16, "off": 0.24, "blend": 0.7, "move": { "push": 0.08 }, "dur": 10 }, "say": "mir", "text": "아, 배송 기사님. 역은 제가 지키고 있을게요. …사실 제가 뭘 지키는지 자꾸 까먹지만요." },
+  { "face": { "mir": "serious" }, "say": "mir", "text": "길에서 노란 빛을 보면 주워 주세요. *유실물*이에요. 주인이 잊은 물건은, 주워 준 사람이라도 기억해야 하거든요." },
+  { "face": { "mir": "smile" }, "say": "mir", "text": "그리고 비 오는 날엔 뛰지 마시고요! …안 듣고 계시네." }
+] }

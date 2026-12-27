@@ -1,0 +1,5 @@
+{ "id": "yeonho_talk", "steps": [
+  { "face": { "yeonho": "smile" }, "turn": { "yeonho": "yunseul" }, "look": { "yeonho": "cam" }, "shot": { "type": "bust", "on": "yeonho", "angle": 16, "off": 0.24, "blend": 0.7, "move": { "push": 0.08 }, "dur": 10 }, "say": "yeonho", "text": "다시 뵙는구려. 내 찾던 전갈이 이 서랍 어딘가에 있을 듯하여 먼저 와 있었소." },
+  { "face": { "yeonho": "serious" }, "say": "yeonho", "text": "저 도장 찍는 이는 도둑이 아니라 *문지기*라오. 잃는 것이 두려워 문을 닫은 게지요." },
+  { "face": { "yeonho": "neutral" }, "say": "yeonho", "text": "허나 전하지 못한 말은 지킨다고 남는 것이 아니오. *건네야* 비로소 남소. 잘 전해 주시구려." }
+] }

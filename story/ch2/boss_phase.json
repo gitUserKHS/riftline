@@ -1,0 +1,9 @@
+{ "id": "boss_phase", "steps": [
+  { "bgm": "tense", "signal": { "sorter": "yellow" }, "anim": { "sorter": "Idle_Rail_Call" }, "shot": { "type": "medium", "on": "sorter", "angle": 24, "dist": 4.6, "height": -1.5, "roll": 8, "off": 0.3, "blend": 0.5, "move": { "push": 0.16 }, "dur": 5, "dof": false }, "sfx": ["stamp", "heart"], "shake": 0.4, "say": "sorter", "text": "분류 실패. 분류 실패. 물품 '류하진'… 보관 기한, *무기한*." },
+  { "place": { "hajin": [-4.6, 114.4, 30] }, "arm": { "hajin": true }, "anim": { "hajin": "Idle_Loop" }, "face": { "hajin": "sad" }, "sfx": ["stamp", "danger"], "flash": 0.35, "color": "#ffb0a0", "fx": { "type": "ring", "at": "hajin", "r": 3, "color": "#ff5a3c" }, "shot": { "type": "wide", "on": "hajin", "angle": 24, "dist": 4.2, "height": 0, "off": 0.8, "fov": 36, "move": { "push": 0.12 }, "dur": 5 }, "say": "hajin", "text": "가람. 그 책상 꽃병 말이야. 누구 건지도 모르면서, *칠 년* 동안 물을 갈았어." },
+  { "sfx": "heart", "shot": { "type": "bust", "on": "sorter", "angle": 6, "dist": 3.0, "height": 0.0, "off": 0.1, "fov": 34, "move": { "push": 0.1 }, "dur": 5, "dof": false }, "signal": { "sorter": "green" }, "wait": 1.4 },
+  { "say": "sorter", "text": "…꽃은… 선배가, *고르기로*… 했는데…" },
+  { "sfx": ["glitch", "rift"], "flash": 0.6, "color": "#c07aff", "shake": 1, "signal": { "sorter": "red" }, "fx": [ { "type": "ring", "at": "sorter", "r": 14, "color": "#b56bff", "dur": 1.2 }, { "type": "tickets", "at": "sorter", "r": 6, "n": 60, "dur": 4 } ], "shot": { "type": "free", "pos": [5, 1.0, 108], "at": [0, 4.0, 134], "to": { "pos": [4, 1.3, 109], "at": [0, 5.0, 134] }, "fov": 58, "roll": -4, "dur": 3, "dof": false }, "wait": 1.8 },
+  { "say": "nuri", "voice": false, "text": "방금 들었지?! 목소리 *섞였어*! 저 안에 아직 있어, 조금만 더!" },
+  { "hide": ["hajin"], "bgm": "boss", "signal": { "sorter": "green" } }
+] }

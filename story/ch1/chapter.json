@@ -1,0 +1,37 @@
+{
+  "id": "ch1", "number": "01", "title": "이름을 부르는 역", "sub": "THE STATION THAT CALLS YOUR NAME",
+  "text": "자정마다 안내 방송이 산 사람의 이름을 부른다. 오늘 불린 이름은, 미르.",
+  "map": "city", "home": "harbor",
+  "stations": ["유리내역", "물마루역", "포구 골목", "방파제", "호명 광장"],
+  "party": ["yunseul", "hajin"],
+  "cines": ["call", "arrival", "sera", "theo", "gate", "boss_intro", "boss_phase", "boss_end", "epilogue", "yeonho_talk"],
+  "npcs": [{ "id": "yeonho", "at": [-12.5, 71.4, 90], "from": 8, "to": 13, "cine": "yeonho_talk", "clip": "Idle_Torch_Loop" }],
+  "lost": [
+    { "id": "conch", "name": "소라 껍데기", "text": "귀에 대면 파도 대신 다음 역 안내가 들린다. 아직 아무도 내리지 않은 역이다.", "at": [-27, -15.5] },
+    { "id": "roundtrip", "name": "반쪽짜리 왕복표", "text": "돌아오는 쪽만 남아 있다. 매표소는 왕복을 팔지 않는다고 했는데.", "at": [14.2, -38] },
+    { "id": "cassette", "name": "젖은 카세트테이프", "text": "겉면에 '어머니께, 방송실에서' 라고 적혀 있다. 되감아도 같은 자리에서 멈춘다.", "at": [7.95, 33.5] },
+    { "id": "float", "name": "이름 쓴 부표", "text": "스물두 개의 이름이 빼곡하다. 전부 다른 글씨인데, 전부 같은 날짜다.", "at": [-23.5, 71.2] },
+    { "id": "whistle", "name": "선장의 호루라기", "text": "불어도 소리가 나지 않는다. 그런데 물결이 한 번, 이쪽으로 돌아섰다.", "at": [23, 84] }
+  ],
+  "flow": [
+    { "type": "cine", "id": "call", "env": "night", "station": 0, "spawn": [0, -11, 0] },
+    { "type": "cine", "id": "arrival", "map": "harbor", "env": "dusk", "station": 1, "spawn": [4, -20, 0] },
+    { "type": "battle", "goal": "승강장에 올라온 잔향을 돌려보내기", "station": 1, "arena": [0, -19.5, 9.5], "waves": [["diver", "diver"], ["singer", "diver", "echo"]], "env": "dusk", "spawn": [0, -22, 0], "bgm": "battle", "hint": "확성기 머리는 멀리서 *소리 고리*를 퍼뜨립니다. *Space*로 넘거나 회피로 통과하세요", "hintTouch": "확성기 머리는 멀리서 *소리 고리*를 퍼뜨립니다. *점프*나 *회피*로 넘기세요" },
+    { "type": "goto", "goal": "바다 위 골목으로 내려가기", "sub": "문이 전부 열려 있고, 아무도 없다", "station": 2, "at": [0, 20], "r": 4, "spawn": [0, -12, 0], "bgm": "shore", "hint": "발목 깊이의 바다입니다. 길에서 벗어나도 빠지지 않습니다" },
+    { "type": "cine", "id": "sera" },
+    { "type": "join", "who": "sera" },
+    { "type": "battle", "goal": "부르는 소리를 끊기", "station": 2, "arena": [0, 36, 9], "waves": [["singer", "diver", "diver"], ["singer", "singer", "runner", "diver"]], "spawn": [0, 30, 0], "bgm": "battle", "hint": "발밑에 *동그란 예고*가 뜨면 물기둥이 솟습니다. 멈추지 말고 움직이세요" },
+    { "type": "goto", "goal": "기타 소리가 나는 방파제로", "sub": "방송보다 크게, 누군가 연주하고 있다", "station": 3, "at": [0, 65], "r": 4.5, "spawn": [0, 44, 0], "bgm": "shore" },
+    { "type": "cine", "id": "theo" },
+    { "type": "join", "who": "theo" },
+    { "type": "battle", "goal": "방파제를 지나갈 길 열기", "station": 3, "arena": [0, 80.5, 8.4], "waves": [["diver", "runner", "singer", "diver"], ["warden", "singer", "diver"]], "spawn": [0, 75, 0], "bgm": "battle", "hint": "*P* 키로 함께 싸울 승객을 바꿀 수 있습니다", "hintTouch": "일시정지의 *승객 편성*에서 함께 싸울 승객을 바꿀 수 있습니다" },
+    { "type": "goto", "goal": "개찰구 너머, 이름이 불린 사람들에게", "sub": "등대가 천천히 돌고 있다", "station": 4, "at": [0, 96], "r": 3.6, "spawn": [0, 88, 0], "bgm": "tense" },
+    { "type": "cine", "id": "gate", "env": "tide" },
+    { "type": "cine", "id": "boss_intro" },
+    { "type": "boss", "boss": "announcer", "adds": ["diver", "singer"], "goal": "안내 방송을 멈추기", "sub": "훑는 소리는 지나가는 순간에 피한다", "station": 4, "arena": [0, 122, 18.5], "phaseCine": "boss_phase", "env": "tide", "spawn": [0, 112, 0], "bgm": "boss", "hint": "바깥에서 *조여 오는 물결*은 낮습니다. *Space*로 뛰어넘을 수 있습니다", "hintTouch": "바깥에서 *조여 오는 물결*은 낮습니다. *점프*로 뛰어넘을 수 있습니다" },
+    { "type": "cine", "id": "boss_end" },
+    { "type": "join", "who": "mir" },
+    { "type": "cine", "id": "epilogue", "env": "dawn", "station": 1, "spawn": [0, -18, 0] },
+    { "type": "clear", "env": "dawn" }
+  ]
+}

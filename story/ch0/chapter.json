@@ -1,0 +1,33 @@
+{
+  "id": "ch0", "number": "00", "title": "막차", "sub": "LAST TRAIN ON LINE 0",
+  "text": "자정의 배송지는 노선도에 없는 역. 승강장에는 이름을 두고 내린 사람들이 서 있다.",
+  "stations": ["유리내역", "횡단보도", "메아리 골목", "균열 광장", "종점"],
+  "party": ["yunseul"],
+  "cines": ["prologue", "hajin", "alley", "noah", "boss_intro", "boss_phase", "boss_end", "epilogue", "mir_talk"],
+  "npcs": [{ "id": "mir", "at": [6.5, -14, 215], "from": 4, "to": 10, "cine": "mir_talk", "clip": "Idle_Talking_Loop" }],
+  "lost": [
+    { "id": "umbrella", "name": "접힌 우산", "text": "손잡이에 이름표를 뗀 자국이 있다. 비는 아직 그치지 않았다.", "at": [-12, -8] },
+    { "id": "watch", "name": "멈춘 손목시계", "text": "00시 00분. 초침만 가늘게 떨리고 있다.", "at": [13.5, 6] },
+    { "id": "photo", "name": "네 사람의 사진", "text": "한 자리가 비어 있는데, 아무도 이상하게 여기지 않았다.", "at": [-7.4, 45] },
+    { "id": "badge", "name": "유실물과 사원증", "text": "사진 칸이 하얗다. 하진의 책상 맞은편 자리 번호다.", "at": [7.6, 71] },
+    { "id": "bell", "name": "작은 승강장 종", "text": "흔들어도 소리가 나지 않는다. 대신 누군가 대답한 것 같다.", "at": [-6.5, 90] }
+  ],
+  "flow": [
+    { "type": "cine", "id": "prologue", "env": "dusk", "station": 0 },
+    { "type": "battle", "goal": "신호를 읽고 잔향을 정리하기", "station": 0, "arena": [0, -4, 12.5], "waves": [["echo", "echo"]], "env": "night", "spawn": [0, -11, 0], "bgm": "battle", "hint": "*마우스 왼쪽*으로 연속 공격, *마우스 오른쪽*으로 회피합니다", "hintTouch": "*공격*으로 연속 공격, *회피*로 피합니다" },
+    { "type": "cine", "id": "hajin" },
+    { "type": "join", "who": "hajin" },
+    { "type": "battle", "goal": "노란불에 피하고, 빨간불에 베기", "station": 0, "arena": [0, -4, 12.5], "waves": [["echo", "caller", "runner"], ["echo", "echo", "caller", "runner"]], "spawn": [0, -8, 0], "bgm": "battle", "hint": "머리가 *빨간불*이 되는 순간 *마우스 오른쪽*으로 피하면 시간이 느려집니다", "hintTouch": "머리가 *빨간불*이 되는 순간 *회피*하면 시간이 느려집니다" },
+    { "type": "goto", "goal": "횡단보도를 건너 메아리 골목으로", "sub": "고가 선로 아래를 지난다", "station": 1, "at": [0, 47], "r": 4, "spawn": [0, 2, 0], "bgm": "field", "hint": "*마우스 오른쪽*을 누른 채 달리면 전력 질주합니다. 노란 빛은 유실물입니다", "hintTouch": "*회피*를 누르고 있으면 전력 질주합니다. 노란 빛은 유실물입니다" },
+    { "type": "cine", "id": "alley" },
+    { "type": "battle", "goal": "막차를 놓친 자를 막기", "station": 2, "arena": [0, 62, 9], "waves": [["caller", "runner", "echo", "caller"], ["warden", "runner"]], "spawn": [0, 55, 0], "bgm": "battle", "hint": "*E* 기술, *Q* 궁극기. 게이지가 가득 차면 컷인이 열립니다", "hintTouch": "*궁극* 버튼이 가득 차면 컷인이 열립니다" },
+    { "type": "goto", "goal": "하늘이 갈라진 광장으로", "sub": "누군가 표를 흩뿌리고 있다", "station": 3, "at": [0, 101], "r": 4.5, "spawn": [0, 72, 0], "bgm": "tense" },
+    { "type": "cine", "id": "noah", "env": "rift" },
+    { "type": "join", "who": "noah" },
+    { "type": "cine", "id": "boss_intro" },
+    { "type": "boss", "goal": "역장을 멈춰 세우기", "sub": "게이지를 깎으면 정차합니다", "station": 4, "arena": [0, 122, 18.5], "phaseCine": "boss_phase", "env": "rift", "spawn": [0, 112, 0], "bgm": "boss", "hint": "바닥에 퍼지는 고리는 *Space*로 뛰어넘거나 회피로 통과합니다", "hintTouch": "바닥에 퍼지는 고리는 *점프*나 *회피*로 넘깁니다" },
+    { "type": "cine", "id": "boss_end" },
+    { "type": "cine", "id": "epilogue", "env": "dawn", "station": 0, "spawn": [0, -10, 0] },
+    { "type": "clear", "env": "dawn" }
+  ]
+}

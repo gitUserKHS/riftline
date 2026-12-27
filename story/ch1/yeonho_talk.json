@@ -1,0 +1,5 @@
+{ "id": "yeonho_talk", "steps": [
+  { "face": { "yeonho": "neutral" }, "turn": { "yeonho": "yunseul" }, "look": { "yeonho": "cam" }, "shot": { "type": "bust", "on": "yeonho", "angle": 16, "off": 0.24, "blend": 0.7, "move": { "push": 0.08 }, "dur": 10 }, "say": "yeonho", "text": "소인도 전할 것이 있어 왔소만, 받을 이의 이름이 물에 젖어 번졌구려. 파발꾼에게는 가장 난감한 일이지요." },
+  { "face": { "yeonho": "serious" }, "say": "yeonho", "text": "부르는 소리에 원망이 없소. 허니 베어서 멎을 소리도 아니오. *들어야 할 이름을 들려주시오.*" },
+  { "face": { "yeonho": "smile" }, "say": "yeonho", "text": "나는 먼저 다음 길목에 가 있겠소. 지하로 내려가는 바람 냄새가 나니, 곧 다시 뵙겠구려." }
+] }

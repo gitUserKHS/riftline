@@ -1,0 +1,16 @@
+{ "id": "badge", "end": [0, -10, 0], "steps": [
+  { "env": "night", "rain": 0.3, "rift": 0.3, "bgm": "field", "hide": ["noah", "announcer", "sorter"], "place": { "yunseul": [1.2, -12.4, 250], "hajin": [-0.6, -13.0, 70], "mir": [-7, -24, 40] }, "shot": { "type": "free", "pos": [13, 7.5, -27], "at": [-2, 5, 6], "to": { "pos": [5.4, 2.2, -18.6], "at": [-0.4, 1.5, -10] }, "fov": 46, "dur": 7, "ease": "inout", "dof": false } },
+  { "fade": 0, "sfx": "chime", "v": 0.6, "wait": 1.6 },
+  { "card": { "kind": "chapter", "title": "주인 없는 방", "sub": "제2화  ·  LINE 0", "dur": 4 }, "wait": 4.8 },
+  { "look": { "yunseul": "hajin", "hajin": "yunseul" }, "prop": { "badge": "hajin.rightHand" }, "anim": { "hajin": "Idle_Lantern_Loop" }, "face": { "hajin": "serious" }, "shot": { "type": "bust", "on": "hajin", "angle": -24, "off": -0.18, "move": { "push": 0.12 }, "dur": 9 }, "say": "hajin", "text": "사원증이야. 사진은 하얗고, 이름은 지워졌어. 자리 번호는… 내 *맞은편*." },
+  { "shot": { "type": "bust", "on": "yunseul", "angle": 22, "off": 0.2 }, "face": { "yunseul": "neutral" }, "say": "yunseul", "text": "사무실에 물어봤어요?" },
+  { "shot": { "type": "close", "on": "hajin", "angle": 24, "off": 0.12, "move": { "push": 0.12 }, "dur": 9 }, "look": { "hajin": null }, "say": "hajin", "text": "물어봤지. 다들 '원래 비어 있던 자리'라더군. 그런데 그 책상 꽃병에… *내가* 매일 물을 갈고 있었어. 왜 그러는지도 모르고." },
+  { "face": { "yunseul": "sad" }, "shot": { "type": "two", "on": "yunseul", "with": "hajin", "side": -1, "move": { "orbit": -9 }, "dur": 14 }, "choice": [ { "text": "몸은 기억하고 있었던 거네요.", "goto": "body", "set": { "vase": true } }, { "text": "꽃은요? 무슨 꽃이었어요?", "goto": "flower" } ] },
+  { "label": "body", "look": { "hajin": "yunseul" }, "shot": { "type": "bust", "on": "hajin", "angle": -20, "off": -0.18 }, "face": { "hajin": "surprised" }, "say": "hajin", "text": "…그런가. 유실물 치고는, 꽤 오래 손에 쥐고 있었군.", "goto": "light" },
+  { "label": "flower", "look": { "hajin": "yunseul" }, "shot": { "type": "bust", "on": "hajin", "angle": -20, "off": -0.18 }, "face": { "hajin": "neutral" }, "say": "hajin", "text": "아무것도. 빈 꽃병이야. 칠 년째, *물만* 갈았어." },
+  { "label": "light", "bgm": "tense", "sfx": ["glitch", "stamp"], "shake": 0.25, "rift": 0.7, "fx": { "type": "spark", "at": "hajin.hand", "r": 3, "n": 50, "color": "#c98aff", "dur": 1.4 }, "face": { "yunseul": "surprised", "hajin": "surprised" }, "shot": { "type": "medium", "on": "hajin", "angle": -14, "off": -0.3, "roll": 5, "move": { "push": 0.18 }, "dur": 4 }, "wait": 1.8 },
+  { "say": "sorter", "name": "사원증", "voice": false, "text": "미분류 물품 확인. 유실물과 *류하진*. 보관 위치… *지하*. 회수를, 시작합니다." },
+  { "prop": { "badge": null }, "anim": { "hajin": "Idle_Loop" }, "shot": { "type": "close", "on": "yunseul", "angle": -20, "off": -0.12 }, "face": { "yunseul": "smile" }, "say": "yunseul", "text": "잘됐네요. 부르는 데가 있으면 *주소*가 있다는 거니까." },
+  { "sfx": ["rift", "train"], "shake": 0.8, "flash": 0.5, "color": "#d9b0ff", "fx": [ { "type": "ring", "at": [0.2, 0.1, -12.6], "r": 6, "color": "#b56bff", "dur": 1.2 }, { "type": "pillar", "at": [0.2, 0.1, -12.6], "r": 3.2, "color": "#b56bff", "dur": 1.8 } ], "shot": { "type": "free", "pos": [4.6, 5.4, -18.4], "at": [0.3, 0.6, -12.6], "to": { "pos": [3.4, 6.6, -16.8], "at": [0.3, 0.2, -12.6] }, "fov": 48, "roll": 8, "dur": 2.6, "dof": false }, "wait": 1.6 },
+  { "fade": 1, "color": "#120a1e", "wait": 1.2 }
+] }

@@ -1,0 +1,10 @@
+{ "id": "gate", "end": [0, 110.5, 0], "steps": [
+  { "env": "tide", "dur": 3, "rain": 0.4, "bgm": "tense", "place": { "yunseul": [-0.6, 96.4, 0], "hajin": [1.4, 95.8, 0], "sera": [-2.6, 95.6, 0], "theo": [3.2, 95.4, 0], "mir": [0, 116, 0] }, "extras": { "p1": ["echo_sea", -6, 122, 0], "p2": ["echo_sea", 5.4, 121, 0], "p3": ["echo_sea", -2.6, 126, 0], "p4": ["echo_sea", 8.6, 126, 350], "p5": ["echo_sea", -9.4, 127, 10] }, "signal": { "p1": "off", "p2": "off", "p3": "off", "p4": "off", "p5": "off" }, "sfx": ["swell", "clock"], "shot": { "type": "free", "pos": [0.6, 5.6, 90], "at": [0, 3.2, 126], "to": { "pos": [0.2, 2.2, 97.6], "at": [0, 4.2, 132] }, "fov": 50, "dur": 7, "ease": "inout", "dof": false }, "wait": 4.2 },
+  { "shot": { "type": "bust", "on": "yunseul", "angle": 20, "off": 0.2, "move": { "push": 0.1 }, "dur": 6 }, "face": { "yunseul": "surprised" }, "say": "yunseul", "text": "사람들이… 전부 바다를 보고 서 있어." },
+  { "shot": { "type": "wide", "on": "mir", "angle": 156, "dist": 5.6, "height": 0, "off": 0.9, "fov": 36, "move": { "push": 0.1 }, "dur": 7 }, "face": { "mir": "neutral" }, "say": "yunseul", "text": "*미르 씨!*" },
+  { "sfx": "heart", "wait": 1.1 },
+  { "shot": { "type": "close", "on": "hajin", "angle": -20, "off": -0.12 }, "face": { "hajin": "serious" }, "say": "hajin", "text": "못 들어. 방송이 이름을 *가져간* 거야. 이제 저 사람한테 미르는… 모르는 사람 이름이지." },
+  { "walk": { "yunseul": [0, 103.5, 2.0, 0], "hajin": [1.6, 102.6, 2.0, 0], "sera": [-1.8, 102.6, 2.0, 0], "theo": [3.3, 102, 2.0, 0] }, "shot": { "type": "free", "pos": [-4.8, 0.7, 101], "at": [0.4, 1.4, 104], "to": { "pos": [-4.0, 0.9, 103.6], "at": [0.4, 1.9, 114] }, "fov": 46, "dur": 6, "ease": "inout", "dof": false }, "sfx": "swell", "wait": 3.6 },
+  { "if": "sera_name", "shot": { "type": "bust", "on": "sera", "angle": 22, "off": 0.2 }, "face": { "sera": "relaxed" }, "say": "sera", "text": "가져갔다면, *다시 불러 주면* 되지 않을까요? 아까 저한테 하신 것처럼." },
+  { "if": "!sera_name", "shot": { "type": "bust", "on": "sera", "angle": 22, "off": 0.2 }, "face": { "sera": "serious" }, "say": "sera", "text": "우산이라면 접었다 펴면 되는데. 사람 이름은… 누가 *불러 줘야* 펴지는 거겠죠." }
+] }

@@ -1,0 +1,17 @@
+{ "id": "epilogue", "end": [0, -10, 0], "steps": [
+  { "env": "dawn", "rain": 0, "rift": 0, "bgm": "ending", "hide": ["noah", "stationmaster"], "place": { "yunseul": [0, -10, 0], "hajin": [9, -20, 300], "mir": [-6, -21, 20] }, "prop": { "phone": "yunseul.rightHand" }, "anim": { "yunseul": "Idle_TalkingPhone_Loop", "mir": "Idle_Talking_Loop" }, "shot": { "type": "free", "pos": [-9, 9.5, -30], "at": [2, 7, 30], "to": { "pos": [-3.4, 2.2, -17], "at": [0.4, 1.4, -9] }, "fov": 46, "dur": 7, "ease": "inout", "dof": false } },
+  { "fade": 0, "wait": 4.4 },
+  { "shot": { "type": "medium", "on": "yunseul", "angle": 24, "off": 0.35, "move": { "push": 0.14 }, "dur": 9 }, "face": { "yunseul": "smile" }, "say": "yunseul", "text": "네, 배송 완료했습니다. 수령인이요? 어… 어라." },
+  { "face": { "yunseul": "surprised" }, "say": "yunseul", "text": "사인은 받았는데요. *이름이*… 기억이 안 나요." },
+  { "prop": { "phone": null }, "anim": { "yunseul": "Idle_Loop" }, "walk": { "hajin": [1.7, -11.6, 1.7, 315] }, "shot": { "type": "wide", "on": "yunseul", "angle": 150, "dist": 6, "height": 0.1, "off": 0.9, "fov": 38 }, "wait": 2.6 },
+  { "say": "hajin", "text": "실례. 혹시 우리, 어젯밤에 만난 적 있나?" },
+  { "turn": { "yunseul": "hajin" }, "look": { "yunseul": "hajin", "hajin": "yunseul" }, "shot": { "type": "ots", "on": "yunseul", "with": "hajin", "side": 1 }, "face": { "yunseul": "serious" }, "say": "yunseul", "text": "글쎄요. 근데 이상하게, 댁한테 착불로 받을 게 있는 것 같은데." },
+  { "shot": { "type": "bust", "on": "hajin", "angle": -20, "off": -0.2 }, "face": { "hajin": "surprised" }, "if": "promise", "say": "hajin", "text": "…이상하군. 나도 그 말을 기다린 것 같아." },
+  { "shot": { "type": "bust", "on": "hajin", "angle": -20, "off": -0.2 }, "face": { "hajin": "smile" }, "if": "!promise", "say": "hajin", "text": "이상하군. 나도 뭔가를 접수하러 온 것 같은데." },
+  { "prop": { "ticket:노아. 잊지 마.": "yunseul.rightHand" }, "anim": { "yunseul": "Idle_Lantern_Loop" }, "look": { "yunseul": null }, "sfx": "pickup", "shot": { "type": "bust", "on": "yunseul", "angle": -28, "off": -0.08, "height": 0.08, "lookY": -0.2, "move": { "push": 0.24 }, "dur": 7 }, "face": { "yunseul": "surprised" }, "say": "yunseul", "text": "주머니에 뭐가… 승차권? 내 글씨네." },
+  { "face": { "yunseul": "sad" }, "shot": { "type": "close", "on": "yunseul", "angle": 12, "off": 0.1, "fov": 23, "move": { "push": 0.1 }, "dur": 7 }, "say": "yunseul", "text": "…*노아*." },
+  { "place": { "noah": [0.4, -2.5, 180] }, "dissolve": { "noah": [1, 0, 2.4] }, "fx": { "type": "tickets", "at": [0.4, 0.1, -2.5], "r": 2.4, "n": 30, "dur": 4 }, "sfx": ["magic", "chime"], "face": { "noah": "joy" }, "turn": { "yunseul": 0, "hajin": 0 }, "look": { "yunseul": "noah", "hajin": "noah", "noah": "yunseul" }, "shot": { "type": "free", "pos": [1.1, 1.5, -14.0], "at": [0.1, 1.35, -2.5], "to": { "pos": [0.8, 1.4, -13.2], "at": [0.1, 1.35, -2.5] }, "fov": 32, "dur": 6 }, "wait": 2.6 },
+  { "shot": { "type": "bust", "on": "noah", "angle": 14, "off": 0.18, "move": { "push": 0.14 }, "dur": 8 }, "say": "noah", "text": "네. 저, 여기 있어요." },
+  { "prop": { "ticket:노아. 잊지 마.": null }, "anim": { "yunseul": "Idle_Loop" }, "face": { "yunseul": "joy", "hajin": "smile" }, "shot": { "type": "close", "on": "yunseul", "angle": 16, "off": 0.12 }, "say": "yunseul", "text": "늦었잖아. *착불*이야, 이거." },
+  { "sfx": "train", "v": 0.5, "shot": { "type": "free", "pos": [2.6, 1.2, -15.5], "at": [0.2, 1.7, -4], "to": { "pos": [6, 9, -26], "at": [-2, 12, 40] }, "fov": 44, "dur": 8, "ease": "inout", "dof": false }, "card": { "kind": "chapter", "title": "제0화  끝", "sub": "NEXT STATION  ·  이름을 부르는 역", "dur": 5.4 }, "wait": 6.6 }
+] }

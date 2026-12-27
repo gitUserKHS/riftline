@@ -1,0 +1,13 @@
+{ "id": "epilogue", "end": [0, -18, 0], "steps": [
+  { "env": "dawn", "rain": 0, "lantern": 1, "bgm": "ending", "hide": ["announcer"], "place": { "yunseul": [0, -11, 0], "hajin": [-5.4, -18, 60], "sera": [3.4, -12, 340], "theo": [6.2, -13.4, 300], "mir": [10, -17, 270] }, "arm": { "theo": true }, "anim": { "theo": "Idle_Loop", "sera": "Idle_Lantern_Loop", "mir": "Idle_Talking_Loop" }, "shot": { "type": "free", "pos": [9, 8, -32], "at": [0, 7, 26], "to": { "pos": [-1.4, 2.0, -20.5], "at": [2.6, 1.4, -10] }, "fov": 46, "dur": 8, "ease": "inout", "dof": false } },
+  { "fade": 0, "sfx": "gull", "wait": 4.4 },
+  { "shot": { "type": "medium", "on": "sera", "angle": 24, "off": 0.3, "move": { "push": 0.12 }, "dur": 9 }, "face": { "sera": "relaxed" }, "look": { "sera": [0, 0, 60] }, "say": "sera", "text": "마을 분들, 하나둘 돌아오고 계세요. 저녁상이 아침상이 됐다고 웃으시던걸요." },
+  { "sfx": "chord", "v": 0.7, "shot": { "type": "bust", "on": "theo", "angle": -18, "off": -0.2, "roll": -4 }, "face": { "theo": "joy" }, "say": "theo", "text": "신곡 제목 정했다. 「*명부에 없습니다*」. 후렴은 다 같이!" },
+  { "walk": { "hajin": [-1.7, -12, 1.4, 60] }, "turn": { "yunseul": 250 }, "shot": { "type": "wide", "on": "yunseul", "angle": 20, "dist": 4.8, "height": 0, "off": -0.8, "fov": 38 }, "look": { "yunseul": "hajin", "hajin": "yunseul" }, "wait": 2.4 },
+  { "shot": { "type": "ots", "on": "hajin", "with": "yunseul", "side": 1, "move": { "push": 0.1 }, "dur": 8 }, "face": { "hajin": "serious" }, "say": "hajin", "text": "명부를 다시 봤어. 스물두 줄이 아니라… *스물세 줄*이야. 마지막 줄은 이름 칸이 하얗고." },
+  { "shot": { "type": "bust", "on": "yunseul", "angle": 22, "off": 0.2 }, "face": { "yunseul": "surprised" }, "say": "yunseul", "text": "그 사람은 뭘 두고 내렸는데요?" },
+  { "look": { "hajin": null }, "shot": { "type": "close", "on": "hajin", "angle": -34, "off": -0.14, "move": { "push": 0.14 }, "dur": 9 }, "face": { "hajin": "sad" }, "say": "hajin", "text": "직책만 적혀 있어. '*유실물과, 조사관.*' …내 맞은편 자리야. 칠 년 동안, 왜 책상이 두 개인지 한 번도 궁금하지 않았는데." },
+  { "sfx": ["glitch", "chime"], "v": 0.7, "shot": { "type": "two", "on": "yunseul", "with": "hajin", "side": -1, "move": { "orbit": 8 }, "dur": 7 }, "face": { "yunseul": "serious" }, "say": "yunseul", "text": "그럼 찾으러 가야죠. *주인 없는 물건은 없다*면서요." },
+  { "face": { "hajin": "smile" }, "shot": { "type": "close", "on": "hajin", "angle": 16, "off": 0.12 }, "say": "hajin", "text": "…그래. 못 찾았을 뿐이지." },
+  { "sfx": "train", "v": 0.5, "shot": { "type": "free", "pos": [-12, 1.6, -9], "at": [0, 1.8, -13], "to": { "pos": [-25, 7, -4], "at": [6, 2, -20] }, "fov": 46, "dur": 8, "ease": "inout", "dof": false }, "card": { "kind": "chapter", "title": "제1화  끝", "sub": "NEXT STATION  ·  주인 없는 방", "dur": 5.4 }, "wait": 6.6 }
+] }

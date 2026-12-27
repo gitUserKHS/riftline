@@ -1,0 +1,6 @@
+{ "id": "boss_phase", "steps": [
+  { "bgm": "tense", "signal": { "stationmaster": "yellow" }, "anim": { "stationmaster": "Idle_Rail_Call" }, "shot": { "type": "medium", "on": "stationmaster", "angle": 24, "dist": 4.4, "height": -1.6, "roll": 8, "off": 0.3, "blend": 0.5, "move": { "push": 0.16 }, "dur": 5, "dof": false }, "sfx": ["clock", "heart"], "shake": 0.4, "say": "stationmaster", "text": "시각이… 맞지 않는다. 열두 번째 종을, *지금* 친다." },
+  { "rift": 1.9, "sfx": ["chime", "rift"], "flash": 0.6, "color": "#ff5a3a", "shake": 1, "signal": { "stationmaster": "red" }, "fx": [ { "type": "train", "at": [-34, 0.05, 134], "yaw": 90, "color": "#ff4a2c", "dur": 2.0 }, { "type": "ring", "at": "stationmaster", "r": 14, "dur": 1.2 } ], "shot": { "type": "free", "pos": [5, 1.0, 108], "at": [0, 4.6, 134], "to": { "pos": [4, 1.3, 109], "at": [0, 5.6, 134] }, "fov": 58, "roll": -4, "dur": 4, "dof": false }, "wait": 2.2 },
+  { "say": "noah", "voice": false, "text": "0호선이 지나가요! 바닥에 *선로*가 그어지면 옆으로 피하세요!" },
+  { "bgm": "boss", "signal": { "stationmaster": "green" } }
+] }

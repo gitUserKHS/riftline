@@ -1,0 +1,10 @@
+{ "id": "boss_phase", "steps": [
+  { "bgm": "tense", "signal": { "announcer": "yellow" }, "anim": { "announcer": "Idle_Rail_Call" }, "shot": { "type": "medium", "on": "announcer", "angle": 24, "dist": 4.4, "height": -1.6, "roll": 8, "off": 0.3, "blend": 0.5, "move": { "push": 0.16 }, "dur": 5, "dof": false }, "sfx": ["chime1", "heart"], "shake": 0.4, "say": "announcer", "text": "승객 *윤슬* 님. …찾았습니다. 승객 윤슬 님. 이제… 대답해 주십시오." },
+  { "place": { "mir": [-6.5, 114.5, 60] }, "face": { "mir": "neutral" }, "sfx": "swell", "shot": { "type": "wide", "on": "mir", "angle": 20, "dist": 4.6, "height": 0, "off": 0.8, "fov": 36, "move": { "push": 0.1 }, "dur": 5 }, "wait": 1.6 },
+  { "say": "yunseul", "voice": false, "text": "*미르 씨!* 정신 차려요! …*교대 시간*이에요!!" },
+  { "sfx": ["heart", "glitch"], "shot": { "type": "close", "on": "mir", "angle": 8, "off": 0.06, "fov": 23, "move": { "push": 0.22 }, "dur": 4 }, "face": { "mir": "surprised" }, "wait": 1.6 },
+  { "arm": { "mir": true }, "sfx": ["join", "perfect"], "flash": 0.3, "color": "#9ab8ff", "fx": { "type": "ring", "at": "mir", "r": 4, "color": "#5b8cff" }, "face": { "mir": "serious" }, "turn": { "mir": "announcer" }, "shot": { "type": "full", "on": "mir", "angle": 24, "dist": 3.0, "height": -0.9, "lookY": -0.4, "off": 0.5, "roll": -6, "fov": 42, "move": { "push": 0.14 }, "dur": 5, "dof": false }, "say": "mir", "text": "…지각이네요. *유리내역 역무원 미르*, 복귀합니다! 시말서는 나중에 쓸게요!" },
+  { "say": "mir", "text": "이 방송, 순서가 있어요! 멀리 퍼지는 고리 다음엔 꼭 *안으로 조여 오는 물결*이에요. 뛰세요!" },
+  { "sfx": ["horn", "rift"], "flash": 0.6, "color": "#6affea", "shake": 1, "signal": { "announcer": "red" }, "fx": [ { "type": "ring", "at": "announcer", "r": 14, "color": "#3ff0d0", "dur": 1.2 }, { "type": "wave", "at": "announcer.chest", "r": 12, "color": "#3ff0d0", "dur": 1 } ], "shot": { "type": "free", "pos": [5, 1.0, 108], "at": [0, 4.0, 134], "to": { "pos": [4, 1.3, 109], "at": [0, 5.0, 134] }, "fov": 58, "roll": -4, "dur": 3, "dof": false }, "wait": 1.8 },
+  { "hide": ["mir"], "bgm": "boss", "signal": { "announcer": "green" } }
+] }
