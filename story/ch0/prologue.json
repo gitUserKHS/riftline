@@ -1,5 +1,10 @@
 { "id": "prologue", "end": [0, -9, 0], "steps": [
-  { "env": "dusk", "rain": 0, "rift": 0, "bgm": "field", "place": { "yunseul": [0, -11, 0], "mir": [7.5, -25, 300] }, "prop": { "parcel": "yunseul.leftHand", "phone": "yunseul.rightHand" }, "anim": { "yunseul": "Idle_TalkingPhone_Loop" }, "shot": { "type": "free", "pos": [17, 15, -36], "at": [-4, 13, 40], "to": { "pos": [7, 4.2, -22], "at": [-0.5, 1.7, -8] }, "fov": 48, "dur": 7.5, "ease": "inout", "dof": false } },
+  { "env": "dusk", "rain": 0, "rift": 0, "bgm": "field", "place": { "yunseul": [0, -11, 0], "mir": [7.5, -25, 300] }, "prop": { "parcel": "yunseul.leftHand", "phone": "yunseul.rightHand" }, "anim": { "yunseul": "Idle_TalkingPhone_Loop" }, "duck": 0.72, "lighting": { "key": 0.12, "rim": 0.33 }, "shot": { "type": "free", "path": [
+    { "pos": [17, 15, -36], "at": [-4, 13, 40], "fov": 52, "focus": 65 },
+    { "pos": [13, 11.8, -29.8], "at": [-2.5, 8.9, 18], "fov": 50, "focus": 49 },
+    { "pos": [8.6, 6.4, -24.2], "at": [-1.4, 3.5, -3], "fov": 46, "focus": 23.8 },
+    { "pos": [7, 4.2, -22], "at": [-0.5, 1.7, -8], "fov": 41, "focus": 13.4 }
+  ], "dur": 7.5, "ease": "inout", "dof": true } },
   { "fade": 0, "sfx": "chime", "v": 0.6, "wait": 1.6 },
   { "card": { "kind": "chapter", "title": "막차", "sub": "제0화  ·  LINE 0", "dur": 4 }, "wait": 5.2 },
   { "shot": { "type": "medium", "on": "yunseul", "angle": 28, "off": 0.35, "move": { "push": 0.16 }, "dur": 9 }, "face": { "yunseul": "neutral" }, "say": "yunseul", "text": "네, 해원퀵 야간조입니다. …아뇨, 출발은 했는데요. 주소가 좀 이상해서요." },
